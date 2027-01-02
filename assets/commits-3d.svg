@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-80 -77 528 362" width="528" height="362" role="img" aria-label="3D commit graph 2027">
   <rect x="-80" y="-77" width="528" height="362" fill="#0a0118"/>
-  <text x="-78" y="-59" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#c084fc">2027 · 165 COMMITS</text>
+  <text x="-78" y="-59" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#c084fc">2027 · 282 COMMITS</text>
   <polygon points="8,0 16,4.5 8,9 0,4.5" fill="#1b0b33" stroke="#0a0118" stroke-width="0.4"/>
   <polygon points="0,4.5 8,9 0,13.5 -8,9" fill="#1b0b33" stroke="#0a0118" stroke-width="0.4"/>
   <polygon points="16,4.5 24,9 16,13.5 8,9" fill="#1b0b33" stroke="#0a0118" stroke-width="0.4"/>
@@ -17,7 +17,7 @@
   <polygon points="8,18 16,22.5 8,27 0,22.5" fill="#1b0b33" stroke="#0a0118" stroke-width="0.4"/>
   <polygon points="24,18 32,22.5 24,27 16,22.5" fill="#1b0b33" stroke="#0a0118" stroke-width="0.4"/>
   <polygon points="40,18 48,22.5 40,27 32,22.5" fill="#1b0b33" stroke="#0a0118" stroke-width="0.4"/>
-  <polygon points="-48,22.5 -40,27 -48,31.5 -56,27" fill="#1b0b33" stroke="#0a0118" stroke-width="0.4"/>
+  <polygon points="-56,-18 -48,-13.5 -48,31.5 -56,27" fill="rgb(118,59,173)" stroke="#0a0118" stroke-width="0.3"/><polygon points="-48,-13.5 -40,-18 -40,27 -48,31.5" fill="rgb(84,43,124)" stroke="#0a0118" stroke-width="0.3"/><polygon points="-48,-22.5 -40,-18 -48,-13.5 -56,-18" fill="#a855f7" stroke="#0a0118" stroke-width="0.3"/>
   <polygon points="-32,22.5 -24,27 -32,31.5 -40,27" fill="#1b0b33" stroke="#0a0118" stroke-width="0.4"/>
   <polygon points="-16,22.5 -8,27 -16,31.5 -24,27" fill="#1b0b33" stroke="#0a0118" stroke-width="0.4"/>
   <polygon points="0,22.5 8,27 0,31.5 -8,27" fill="#1b0b33" stroke="#0a0118" stroke-width="0.4"/>
